@@ -1,0 +1,7 @@
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+Sitemap: https://harrisoncollectibles.com/sitemap.xml
